@@ -48,7 +48,7 @@ tag: [ LT ]
 
 ## Googleスライドを埋め込む
 [このページ](https://support.google.com/docs/answer/37579) を見ながら埋め込み用のコードを取得して、そのままMarkdownに貼るだけです  
-- サイズは 中
+- サイズは 小
 - スライドについてのちょっとした [バグ](https://github.com/prog-g/prog-g.github.io/issues/7)
 
 
