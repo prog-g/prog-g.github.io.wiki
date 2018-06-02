@@ -23,6 +23,15 @@ tag: [ LT ]
 ```
 
 
+## 脚注をつける
+Jekyllは [kramdown](https://kramdown.gettalong.org) を使うので注釈が書けます
+```markdown
+こんな感じで脚注をつけられる。[^1]
+
+[^1]: 注釈内容を書く。脚注とは番号で対応している。
+```
+
+
 ## 画像をいれる
 <https://jekyllrb.com/docs/posts/#including-images-and-resources>
 
