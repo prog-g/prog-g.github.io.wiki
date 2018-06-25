@@ -56,13 +56,14 @@ Jekyllは [kramdown](https://kramdown.gettalong.org) を使うので注釈が書
 
 
 ## Googleスライドを埋め込む
-[このページ](https://support.google.com/docs/answer/37579) を見ながら埋め込み用のコードを取得して、そのままMarkdownに貼るだけです  
-- サイズは 小
+[このページ](https://support.google.com/docs/answer/183965?hl=en) を見ながら埋め込み用のコードを取得して、そのままMarkdownに貼るだけです
+
+- サイズは 小(480x299)
 - スライドについてのちょっとした [バグ](https://github.com/prog-g/prog-g.github.io/issues/7)
 
 
 ## 数式をいれる
 LaTeXの記法で数式が書けます
 ```latex
-$$a^2 + b^2 = c^2$$
+$$ a^2 + b^2 = c^2 $$
 ```
