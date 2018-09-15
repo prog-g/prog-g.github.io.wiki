@@ -1,5 +1,4 @@
-[Webサイトを作った](https://prog-g.github.io/2018/03/30/Web%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%9F.html) には書いてないことを紹介しています  
-編集歓迎！
+[Webサイトを作った](https://prog-g.github.io/2018/03/30/Web%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%9F.html) や [Jekyllのドキュメント](https://jekyllrb.com/docs) には書いてないことを紹介しています
 
 
 ## タイトルを上書きする
