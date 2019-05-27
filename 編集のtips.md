@@ -3,7 +3,7 @@
 ## タイトルを上書きする
 
 ページのタイトルはファイル名で決まりますが、これには勝手に [capitalize](https://shopify.github.io/liquid/filters/capitalize/) がかかるようで、最初に出現する英単語の先頭は大文字になってしまいます。
-例えば _2018-04-12-第 1 回 LT.md_ の場合、タイトルは 「第 1 回 lT」 となり実際の url ともずれが生じます。
+例えば _2018-04-12-第1回LT.md_ の場合、タイトルは「第1回lT」となり実際の url ともずれが生じます。
 このような場合は、明示的に `title` 変数を宣言してタイトルを上書きしてしまいましょう。
 
 ```md
@@ -62,9 +62,10 @@ _assets/_ 以下に分かりやすい名前で配置しましょう。
 
 ## Google スライドを埋め込む
 
-[このページ](https://support.google.com/docs/answer/183965?hl=en) を見ながら埋め込み用のコードを取得し、そのまま Markdown に貼るだけです。
+16:9 でスライドを作り、[このページ](https://support.google.com/docs/answer/183965?hl=en) を見ながら埋め込み用のコードを取得して貼り付けます。
 
-- サイズは 小(480x299)
+- サイズは 640 x 390 にしてください
+  - [関連するコメント](https://github.com/prog-g/prog-g.github.io/pull/55#discussion_r287200373)
 - スライドについてのちょっとした [バグ](https://github.com/prog-g/prog-g.github.io/issues/7)
 
 ## 数式をいれる
