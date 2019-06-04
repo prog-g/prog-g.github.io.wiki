@@ -66,6 +66,12 @@ _assets/_ 以下に分かりやすい名前で配置しましょう。
 
 - サイズは 640 x 390 にしてください
   - [関連するコメント](https://github.com/prog-g/prog-g.github.io/pull/55#discussion_r287200373)
+- `slide` クラスを付与した `div` 要素で包んでください
+```html
+<div class="slide">
+  <iframe ... width="640" height="390" ...></iframe>
+</div>
+```
 - スライドについてのちょっとした [バグ](https://github.com/prog-g/prog-g.github.io/issues/7)
 
 ## 数式をいれる
