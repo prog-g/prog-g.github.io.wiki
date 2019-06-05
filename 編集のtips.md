@@ -62,16 +62,18 @@ _assets/_ 以下に分かりやすい名前で配置しましょう。
 
 ## Google スライドを埋め込む
 
-16:9 でスライドを作り、[このページ](https://support.google.com/docs/answer/183965?hl=en) を見ながら埋め込み用のコードを取得して貼り付けます。
+16:9 でスライドを作り、[このページ](https://support.google.com/docs/answer/183965?hl=ja) を見ながら埋め込み用のコードを取得して貼り付けます。
 
 - サイズは 640 x 390 にしてください
   - [関連するコメント](https://github.com/prog-g/prog-g.github.io/pull/55#discussion_r287200373)
 - `slide` クラスを付与した `div` 要素で包んでください
+
 ```html
 <div class="slide">
   <iframe ... width="640" height="390" ...></iframe>
 </div>
 ```
+
 - スライドについてのちょっとした [バグ](https://github.com/prog-g/prog-g.github.io/issues/7)
 
 ## 数式をいれる
