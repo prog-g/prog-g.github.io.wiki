@@ -1,3 +1,5 @@
+## Linux or WSL
+
 Ubnutu18.04 を想定しています。
 Windows の人は [WSL を入れて](https://prog-g.github.io/2018/05/06/n%E5%88%86%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8BWSL%E5%B0%8E%E5%85%A5.html) ください。
 
@@ -16,3 +18,14 @@ nvm install --lts
 
 どうしても `apt` で入れたい場合は [リポジトリを追加](https://nodejs.org/ja/download/package-manager/#debian-and-ubuntu-based-linux-distributions-debian-ubuntu-linux) するといいでしょう。
 [n](https://github.com/tj/n) で入れてもいいと思います。
+
+## macOS
+
+Homebrew で入ります。
+
+```sh
+brew update
+brew install node
+```
+
+複数のバージョンを入れたい場合は [nodebrew](https://github.com/hokaccha/nodebrew) を使うといいでしょう。
